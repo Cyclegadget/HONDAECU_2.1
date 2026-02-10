@@ -1,11 +1,3 @@
-[![Build Status](https://ci.appveyor.com/api/projects/status/rigvo8jwvgaxcbtp?svg=true)](https://ci.appveyor.com/project/RyanHope/hondaecu)
-
-### Please Donate!
-
-Research and development takes time and money. Since it is my goal to keep this project opensource, if you find this project useful, please consider donating.
-
-[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=XL3H864LE567E)
-
 ## Software
 
 ### Windows
@@ -82,7 +74,6 @@ If you make a bench harness to work with your ECU you will need a 2.5 amp power 
 ## General Resources
 
 * http://forum.pgmfi.org/index.php
-* http://ecuhacking.activeboard.com
 * http://www.motorsport-brix.de
 * https://gonzos.net/projects/ctx-obd
 * http://opengarages.org/handbook/ebook
